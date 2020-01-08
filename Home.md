@@ -7,4 +7,4 @@ Module features:
 - USB for firmware upgrade
 
 ![](https://github.com/elhep/CPCIS-AC-PSU/blob/master/DOC/view_front-rear.png)
-![](https://github.com/elhep/CPCIS-AC-PSU/blob/master/DOC/view_front-rear.png)
+![](https://github.com/elhep/CPCIS-AC-PSU/blob/master/DOC/view_back-rear.png)
